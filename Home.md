@@ -10,7 +10,7 @@ Nota: Para utilizar a extensão WekaPAR, é necessário ter instalada a ferramen
 Caso ainda não possua a ferramenta WEKA, clique [aqui](http://www.cs.waikato.ac.nz/ml/weka/downloading.html) para realizar o download.
 
 # **Como instalar?**
-Para instalar a extensão WekaPAR na ferramenta WEKA, clique [aqui](https://github.com/).
+Para instalar a extensão WekaPAR na ferramenta WEKA, você pode [ler](https://github.com/) ou [assistir](https://github.com/) nossas instruções.
 
 # **Como utilizar?**
 Para utilizar a extensão WekaPAR, você pode [ler](https://github.com/) ou [assistir](https://github.com/) nossas instruções.
