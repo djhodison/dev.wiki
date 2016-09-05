@@ -3,8 +3,6 @@ A WekaPAR é uma extensão que acrescenta recursos de visualização, filtragem 
 
 Para obter mais informações sobre a extensão WekaPAR, leia [isto](https://github.com/djhodison/dev/blob/master/README.md#o-que-é-wekapar).
 
-![Teste](http://cabobranco.fm.br/wp-content/uploads/2016/08/oasis.jpg)
-
 # **Como obter?**
 Para obter a extensão WekaPAR, clique [aqui](https://github.com/).
 
