@@ -5,7 +5,7 @@ Esta extensão aprimora as funcionalidades da WEKA, acrescentando recursos de vi
 
 O propósito da WekaPAR é prover ao usuário da ferramenta WEKA um ambiente onde as regras mais interessantes possam ser selecionadas, dado um conjunto de parâmetros estabelecidos pelo usuário, e, ao mesmo tempo que a WekaPAR se integra a WEKA, garante a independência entre a extração de regras de associação pelo algoritmo da WEKA e o pós-processamento dos padrões obtidos.
 
-> **Nota:** Para utilizar a extensão WekaPAR, é necessário ter instalada a ferramenta WEKA.
+> **Nota:** Para utilizar a extensão WekaPAR, é necessário que o usuário tenha instalado a ferramenta WEKA.
 Caso ainda não possua a ferramenta WEKA, clique [aqui](http://www.cs.waikato.ac.nz/ml/weka/downloading.html) para realizar o download.
 
 # **Como obter?**
