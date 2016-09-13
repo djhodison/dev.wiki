@@ -34,7 +34,7 @@ Para utilizar a extensão WekaPAR, você pode [assistir](https://github.com/) ou
 > * Em 'Result list', abra o menu de contexto, clicando com o botão direito do mouse, sobre o item desejado.
 > * Selecone 'Plugins' e depois 'View in postprocess tab'.
 
-> * ### Na aba **'Postprocess associations'** você irá encontrar:
+> ### Na aba **'Postprocess associations'** você irá encontrar:
 > * **Command bar:** Contém opções para salvar as regras apresentadas em arquivo, abrir novamente o conjunto de regras e exportá-lo no formato CSV. No entanto, esta funcionalidade limita-se a etapa de pós-processamento. Caso exista a necessidade de refazer atividades relacionadas a outras etapas, como a seleção de dados, o algoritmo deverá ser executado novamente para gerar novas regras.
 > * **Filter for rules:** Contém opções de filtros para serem aplicados nas regras por meio da seleção de atributos e rótulos.
 > * **Minimun values for metrics:** Contém filtros para selecionar regras com base em valores mínimos estabelecidos para as medidas de interesse.
