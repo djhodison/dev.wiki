@@ -16,6 +16,8 @@ Para obter a extensão WekaPAR, clique [aqui](https://github.com/).
 # **Como instalar?**
 Para instalar a extensão WekaPAR na ferramenta WEKA, você pode [assistir](https://github.com/) ou ler as instruções abaixo.
 
+> **Nota:** Em caso de dúvidas ou problemas, recomendamos o acesso à página do [gerenciador de pacotes](http://weka.wikispaces.com/How+do+I+use+the+package+manager%3F) disponibilizada pela WEKA.
+
 ## **Manual de Instalação:**
 > * Abra a ferramenta WEKA, clique em 'Tools' e depois em 'Package manager'.
 > * Clique em 'File/URL' no canto superior direito.
