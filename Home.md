@@ -48,6 +48,9 @@ Até a versão 3.7.13 existia um bug que, em alguns casos, poderia gerar valores
 
 Portanto, esta é a versão na qual o plugin pode ser utilizado sem o bug.
 
+# **Como contribuir com a WekaPAR?**
+Para contribuir com a extensão WekaPAR, leia:
+
 # **Estou com problemas. O que devo fazer?**
 Para problemas com o download da extensão WekaPAR, clique [aqui](https://github.com/).
 
@@ -57,7 +60,5 @@ Para problemas com o valores divergentes, clique [aqui](https://github.com/).
 
 Você também pode entrar com contato direto com a equipe WekaPAR por meio deste [link](https://github.com/).
 
-# **Como contribuir com a WekaPAR?**
-Para contribuir com a extensão WekaPAR, leia:
 
 
