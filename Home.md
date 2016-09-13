@@ -8,13 +8,13 @@ O propósito da WekaPAR é prover ao usuário da ferramenta WEKA um ambiente ond
 # **Como obter?**
 Para obter a extensão WekaPAR, clique [aqui](https://github.com/).
 
-> * Nota: Para utilizar a extensão WekaPAR, é necessário ter instalada a ferramenta WEKA.
+> **Nota:** Para utilizar a extensão WekaPAR, é necessário ter instalada a ferramenta WEKA.
 Caso ainda não possua a ferramenta WEKA, clique [aqui](http://www.cs.waikato.ac.nz/ml/weka/downloading.html) para realizar o download.
 
 # **Como instalar?**
 Para instalar a extensão WekaPAR na ferramenta WEKA, você pode [assistir](https://github.com/) ou ler as instruções abaixo.
 
-> * Nota: Não é necessário descompactar a extensão WekaPAR para efetuar o procedimento de instalação.
+> **Nota:** Não é necessário descompactar a extensão WekaPAR para efetuar o procedimento de instalação.
 
 ## **Manual de Instalação:**
 > * Abra a ferramenta WEKA, clique em 'Tools' e depois em 'Package manager'.
