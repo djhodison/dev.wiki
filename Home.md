@@ -51,7 +51,7 @@ Portanto, esta é a versão na qual o plugin pode ser utilizado sem o bug.
 # **Como contribuir com a WekaPAR?**
 Para contribuir com a extensão WekaPAR, leia:
 
-# **Estou com problemas. O que devo fazer?**
+# **Estou com problemas ou dúvidas. O que devo fazer?**
 Para problemas com o download da extensão WekaPAR, clique [aqui](https://github.com/).
 
 Para problemas com a instalação da extensão WekaPAR, clique [aqui](https://github.com/).
