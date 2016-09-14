@@ -39,10 +39,10 @@ Para utilizar a extensão WekaPAR, você pode [assistir](https://github.com/) ou
 > ### Na aba **'Postprocess associations'** você irá encontrar:
 ![aba](https://lh3.googleusercontent.com/6TTX448ng8QKACuIAMIiZBDDU9FKCrQDtsWITbT3VegppbdJLa9E00-4GWA8Br8ZDMQPG6lX23yaaClLJRtwHGWxs433aDCDpGziadLz-lYeuAdcwGSQbBQZml9UqxVRvV5nk9GJqS1e1Lt9ka1lKcfyy2x_f-QxGjbAjDWxQZQM9gTew3ltvwfvtAEazOoOYxjMznvflN0uAHXgyaWEp_60wubGrETizLuyTmnhPDvpe-yrz4r79ZoKBY3hNvstuEPxbdc5sDXXkK85sYmk8p5J-F_ekl6N98OQsAvrNQmBYQA_Q8I4_Bd1WjUQe5FBNUKHKIWtAVkWLc4t4aOo3DTCGUm1iklYoDcYV6Vs1pJuyeckGUYEAwaMsr2LBiFdVaAIi8CXjBG0QUgUY6hlWYh3FgMW_wiqi2RL2VoM0Cku1fqM1cq2TDq14cwl4KZxmMOStK299Wvtq8sjhesj9DUJwdpIS6WIuFIkPBeB-ReNhJMrIDygU9mHTgmAOuNRsuAT0CZHSOECnNZ0dLemY7naXFwiP6klLWBkqpsvqEn8GnT9zUUdjRwwwaeKnRx-3UdD8tlPFCVp2j42kY-P019Qh7JVms603uPX-BBvxgUCke0=w1019-h422-no)
 > * **1) Command bar:** Contém opções para salvar as regras apresentadas em arquivo, abrir novamente o conjunto de regras e exportá-lo no formato CSV. No entanto, esta funcionalidade limita-se a etapa de pós-processamento. Caso exista a necessidade de refazer atividades relacionadas a outras etapas, como a seleção de dados, o algoritmo deverá ser executado novamente para gerar novas regras.
-> * **2) Filter for rules:** Contém opções de filtros para serem aplicados nas regras por meio da seleção de atributos e rótulos.
-> * **3) Minimun values for metrics:** Contém filtros para selecionar regras, com base em valores mínimos estabelecidos, para as medidas de interesse.
-> * **4) Rules:** Tabela para exibição das regras obtidas. Cada regra é exibida em uma linha contendo, além de seu antecedente e consequente, as medidas de interesse.
-> * **5) Status:** Permite que o usuário seja informado sobre o que está sendo executado pela extensão.
+> **2) Filter for rules:** Contém opções de filtros para serem aplicados nas regras por meio da seleção de atributos e rótulos.
+> **3) Minimun values for metrics:** Contém filtros para selecionar regras, com base em valores mínimos estabelecidos, para as medidas de interesse.
+> **4) Rules:** Tabela para exibição das regras obtidas. Cada regra é exibida em uma linha contendo, além de seu antecedente e consequente, as medidas de interesse.
+> **5) Status:** Permite que o usuário seja informado sobre o que está sendo executado pela extensão.
 
 # **Qual a compatibilidade?**
 A extensão WekaPAR funciona a partir da versão 3.7.8 da ferramenta WEKA. Entretanto, aconselhamos que os usuários estejam com a ferramenta WEKA em sua versão 3.8.0 ou superior.
