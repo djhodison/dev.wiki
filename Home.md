@@ -54,7 +54,10 @@ Portanto, esta é a versão na qual o plugin pode ser utilizado sem o bug.
 
 # **Como contribuir com a WekaPAR?**
 Você pode contribuir com a extensão WekaPAR das seguintes formas:
+* Através de pull request.
+> ##**Sobre o processo de pull request:**
 
+* Reportando um problema ou bug na extensão WekaPAR.
 
 
 > **Nota:** Recomendamos a consulta ao [manual](https://sourceforge.net/projects/weka/files/documentation/3.8.x/WekaManual-3-8-0.pdf/download?use_mirror=ufpr&download=) e ao [Wiki](http://weka.wikispaces.com/) da ferramenta WEKA para informações sobre o desenvolvimento de extensões.
