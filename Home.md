@@ -54,11 +54,14 @@ Portanto, esta é a versão na qual o plugin pode ser utilizado sem o bug.
 
 # **Como contribuir com a WekaPAR?**
 Você pode contribuir com a extensão WekaPAR das seguintes formas:
-> * Através de pull request.
+* Através de um processo de pull request.
 
 > ## **Sobre o processo de pull request:**
 > * Um pull request é uma forma de submeter contribuições para um projeto de código aberto. O processo de pull request ocorre quando um desenvolvedor envia mudanças com o intuito de serem incluídas no repositório principal, que podem ou não ser aceitas.
-> * Para mais detalhes sobre o processo de pull request, recomendamos a leitura da seção **GitHub Help:** [About pull requests](https://help.github.com/articles/about-pull-requests/) e do artigo disponibilizado pelo **OSS Watch:** [What is a pull request?](http://oss-watch.ac.uk/resources/pullrequest)
+> * Para mais detalhes sobre o processo de pull request, recomendamos as seguintes leituras:
+* **GitHub Help:** [About pull requests](https://help.github.com/articles/about-pull-requests/).
+* **OSS Watch:** [What is a pull request?](http://oss-watch.ac.uk/resources/pullrequest)
+
 * Reportando um problema ou bug na extensão WekaPAR.
 
 
