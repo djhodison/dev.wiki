@@ -22,7 +22,8 @@ Para instalar a extensão WekaPAR na ferramenta WEKA, você pode [assistir](http
 > * Abra a ferramenta WEKA, clique em 'Tools' e depois em 'Package manager'.
 > * Clique em 'File/URL' no canto superior direito.
 > * Clique em 'Browse', localize e selecione a extensão WekaPAR. Em seguida, clique em 'OK'.
-> * Você deverá visualizar um aviso alertando a necessidade de reiniciar a ferramenta WEKA. 
+> * Você deverá visualizar um aviso alertando a necessidade de reiniciar a ferramenta WEKA:
+> ![restart](https://lh3.googleusercontent.com/PA-yKXilSyR1fV8pwmTYekmagX3df7xwYnCxjYcR2Mxyu6UJ6fSi0quEnjNKTi6DbiFBle6rpl1YcdWk9rK_t8-EHbcaRRYf6SRuTCIG8z2ENaFq7lzlxI1Gq-SlS-7i0TdHOjTqJJLLfSBCKRXS3_8IsbPjjUeH1tkznRef9Nx3xn1oNs67edL9WAjdV3E5-y_pFglvIuh9-uIHheZlSl4mu6sSisK0qNjjze-fKrDBra08BClrQQrpnx5fVFbnlGWrYBJh6-Qi84sLxmzRB-YmC9RUhv0kNSw2zB_2FX4wIRzZdGVYgszLvXJouQ_AAOrxykwRnCtHXmOQjVir5T_GNrIfzgNQKcMyxT_mEn27FAniK8GX7pAykLnizMdbLBnyYJ4LRfWBcgDgX0L63NWfqkBhE2pk2fzJfBp8bm30TiTniUN_7MKLFETCrb0EQSrgOYBqPfa3gg59clGCXAJhRX4FTuVXPUsjHU5SV7liFFvU3Bpw1k1gWeo3F4XbveYPNyeyQ5OIIlPL4IrTFGulrVLmzFIs0XC4rgLBB4AltBEbUrBkbnyas9pYx_Q7XFnUrEfGfq4BZQmpml9ku47PjpUWf-S1nAkC5iUEmPQmUvg=w365-h158-no)
 > * Após reiniciar a ferramenta WEKA, clique em 'Explorer'.
 > * Você deverá visualizar uma nova aba chamada 'Postprocess associations'.
 > * Parabéns! Você instalou a extensão WekaPAR com sucesso.
