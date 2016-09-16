@@ -71,10 +71,12 @@ Você pode contribuir com a extensão WekaPAR das seguintes formas:
 > ## **Problemas ou bugs:**
 > Você pode contribuir com a extensão WekaPAR [reportando](https://github.com/) problemas ou bugs encontrados durante a utilização.
 
-
-
-
 # **Estou com problemas ou dúvidas. O que devo fazer?**
+* Para problemas com o valores divergentes, clique [aqui](https://github.com/).
+
+* Para problemas ou dúvidas **que não possuam** relação direta com a extensão WekaPAR, recomendamos a [lista de usuários](https://list.waikato.ac.nz/mailman/listinfo/wekalist) da ferramenta WEKA.
+
+* Para dúvidas e sugestões **que possuam** relação direta com a extensão WekaPAR, você pode entrar em contato conosco através do e-mail: **danielnsilva@gmail.com**.
 
 
 
