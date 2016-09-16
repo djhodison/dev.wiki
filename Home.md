@@ -68,6 +68,9 @@ Você pode contribuir com a extensão WekaPAR das seguintes formas:
 
 * Reportando um problema ou bug na extensão WekaPAR.
 
+> ## **Problemas ou bugs:**
+> Você pode contribuir com a extensão WekaPAR [reportando](https://github.com/) problemas ou bugs encontrados durante a utilização.
+
 
 
 
