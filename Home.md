@@ -1,5 +1,5 @@
 # **O que é WekaPAR?**
-A WekaPAR é uma extensão que acrescenta recursos de visualização, filtragem e análise de Regras de Associação geradas a partir da ferramenta de mineração de dados [WEKA](http://www.cs.waikato.ac.nz/ml/weka/).
+A WekaPAR é uma extensão que acrescenta recursos de visualização, filtragem e análise de Regras de Associação geradas a partir da ferramenta de mineração de dados  <a href="http://theli.nk" target="_blank">the text you see</a>.
 
 Esta extensão aprimora as funcionalidades da WEKA, acrescentando recursos de visualização e análise de regras geradas, de forma integrada a ferramenta WEKA, e sem a obrigatoriedade de realizar um processo de exportação e importação dos dados. Esta extensão não modifica a forma como as regras de associação são geradas na WEKA. 
 
