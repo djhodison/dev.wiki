@@ -33,7 +33,7 @@ Para utilizar a extensão WekaPAR, você pode [assistir](https://www.youtube.com
 
 ## **Manual de Utilização:**
 > ![plugin](https://lh3.googleusercontent.com/GRd4AlL2gZwFB31i18Brwt74V-rwe_XbQfVen8A_owL-8GHqV6FPNYQzNC1W92GUWYc447LqaanqHrVTHTdLWbBLfW_RWOS47ru7Ajz5t8JOKdcR8JBtNnMG8_UiR5S7GOYTDcs3Yjk4JU8EkdAWh4kDSpNNzAKtAeUXhQ0T0o3rAxGgcywftoYBQvlmuqo5FBlaiU2LVEfmtyi0dYO4SMlkkcsyZL4tIdEgajjVn0FB1ynROGhgJB71xO9h_9JTyhbuzj-s1oyzVJu7O9YoEqIuEu9pB0yUsySI4tZ4FsrHVD16X7vVZUsP-M3m9Nen-aSbI2wlljU8rMCvItv9r5K8_tNRnqIpWX5W6sx7F1voW9eewD2Oy_8CX8wB7zb0uc7FZF9xhhaqIh7MnkVsWu_WkBS205vESERBeDG7_LrptPGxPY6njG9q9OeISgMuKxU885wcR9bJMOIt5RywTC9wMjpGBldAJ1Tyffjo0GdQil7VN4CeEYy3-OIPeM8fOt320qGEa8BHofM4H0JVvysFSRpLz15AHfsWKtVvbmRs2N57zut92EY89Aw-1zgF7imVZYSxr3oDQZVjlB5DIXPRNDFtexvJY0O-_gQ8UkWGNK0=w1013-h451-no)
-> * Obtenha regras de associação normalmente, através da aba 'Associate'. Para obter instruções mais detalhadas sobre procedimentos anteriores a este, recomendamos assistir nosso [vídeo](https://github.com/) contendo instruções detalhadas.
+> * Obtenha regras de associação normalmente, através da aba 'Associate'. Para obter instruções mais detalhadas sobre procedimentos anteriores a este, recomendamos assistir nosso [vídeo](https://www.youtube.com/watch?v=c-fJzvWmQ7A) contendo instruções detalhadas.
 > * Marque a opção 'Store output for visualization' e clique em 'Start' para obter as regras de associação.
 > * Em 'Result list', abra o menu de contexto, clicando com o botão direito do mouse, sobre o item desejado.
 > * Selecone 'Plugins' e depois 'View in postprocess tab'.
