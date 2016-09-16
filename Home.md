@@ -64,10 +64,12 @@ Você pode contribuir com a extensão WekaPAR das seguintes formas:
 * **GitHub Help:** [About pull requests](https://help.github.com/articles/about-pull-requests/).
 * **OSS Watch:** [What is a pull request?](http://oss-watch.ac.uk/resources/pullrequest)
 
+> **Nota:** Recomendamos a consulta ao [manual](https://sourceforge.net/projects/weka/files/documentation/3.8.x/WekaManual-3-8-0.pdf/download?use_mirror=ufpr&download=) e ao [Wiki](http://weka.wikispaces.com/) da ferramenta WEKA para informações sobre o desenvolvimento de extensões.
+
 * Reportando um problema ou bug na extensão WekaPAR.
 
 
-> **Nota:** Recomendamos a consulta ao [manual](https://sourceforge.net/projects/weka/files/documentation/3.8.x/WekaManual-3-8-0.pdf/download?use_mirror=ufpr&download=) e ao [Wiki](http://weka.wikispaces.com/) da ferramenta WEKA para informações sobre o desenvolvimento de extensões.
+
 
 # **Estou com problemas ou dúvidas. O que devo fazer?**
 
