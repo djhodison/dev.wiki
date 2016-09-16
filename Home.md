@@ -14,7 +14,7 @@ Para obter a extensão WekaPAR, clique [aqui](https://github.com/).
 > **Nota:** Não é necessário descompactar a extensão WekaPAR para efetuar o procedimento de instalação.
 
 # **Como instalar?**
-Para instalar a extensão WekaPAR na ferramenta WEKA, você pode [assistir](https://github.com/) ou ler as instruções abaixo.
+Para instalar a extensão WekaPAR na ferramenta WEKA, você pode [assistir](https://www.youtube.com/watch?v=j2DjdK7gJJ8) ou ler as instruções abaixo.
 
 > **Nota:** Em caso de dúvidas ou problemas, recomendamos o acesso à página do [gerenciador de pacotes](http://weka.wikispaces.com/How+do+I+use+the+package+manager%3F) disponibilizada pela WEKA.
 
@@ -28,7 +28,7 @@ Para instalar a extensão WekaPAR na ferramenta WEKA, você pode [assistir](http
 > * Parabéns! Você instalou a extensão WekaPAR com sucesso.
 
 # **Como utilizar?**
-Para utilizar a extensão WekaPAR, você pode [assistir](https://github.com/) ou ler as instruções abaixo.
+Para utilizar a extensão WekaPAR, você pode [assistir](https://www.youtube.com/watch?v=c-fJzvWmQ7A) ou ler as instruções abaixo.
 
 ## **Manual de Utilização:**
 > ![plugin](https://lh3.googleusercontent.com/GRd4AlL2gZwFB31i18Brwt74V-rwe_XbQfVen8A_owL-8GHqV6FPNYQzNC1W92GUWYc447LqaanqHrVTHTdLWbBLfW_RWOS47ru7Ajz5t8JOKdcR8JBtNnMG8_UiR5S7GOYTDcs3Yjk4JU8EkdAWh4kDSpNNzAKtAeUXhQ0T0o3rAxGgcywftoYBQvlmuqo5FBlaiU2LVEfmtyi0dYO4SMlkkcsyZL4tIdEgajjVn0FB1ynROGhgJB71xO9h_9JTyhbuzj-s1oyzVJu7O9YoEqIuEu9pB0yUsySI4tZ4FsrHVD16X7vVZUsP-M3m9Nen-aSbI2wlljU8rMCvItv9r5K8_tNRnqIpWX5W6sx7F1voW9eewD2Oy_8CX8wB7zb0uc7FZF9xhhaqIh7MnkVsWu_WkBS205vESERBeDG7_LrptPGxPY6njG9q9OeISgMuKxU885wcR9bJMOIt5RywTC9wMjpGBldAJ1Tyffjo0GdQil7VN4CeEYy3-OIPeM8fOt320qGEa8BHofM4H0JVvysFSRpLz15AHfsWKtVvbmRs2N57zut92EY89Aw-1zgF7imVZYSxr3oDQZVjlB5DIXPRNDFtexvJY0O-_gQ8UkWGNK0=w1013-h451-no)
