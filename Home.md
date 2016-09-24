@@ -73,7 +73,7 @@ You can contribute to the WekaPAR extension in the following ways:
 # **I have problems or questions. What should I do?**
 * For problems with the diverging values, read the [compatibility section](https://github.com/).
 
-* For problems or questions which **do not have** a direct relation with the WekaPAR extension, we recommend the [list of users](https://list.waikato.ac.nz/mailman/listinfo/wekalist) of the WEKA tool.
+* For problems or questions which **doesn't have** a direct relation with the WekaPAR extension, we recommend the [list of users](https://list.waikato.ac.nz/mailman/listinfo/wekalist) of the WEKA tool.
 
 * For questions and suggestions **that have** direct relation with the extension WekaPAR, you may contact us by e-mail: **danielnsilva@gmail.com**.
 
