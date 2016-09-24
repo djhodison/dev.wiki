@@ -59,7 +59,7 @@ You can contribute to the WekaPAR extension in the following ways:
 > ## **About the pull request process:**
 > A pull request is a way to submit contributions to an open source project. The pull request process occurs when a developer sends changes in order to be included in the main repository, which may or may not be accepted.
 
-> For more details on the pull request process, we recommend the following readings:
+> For more details about the pull request process, we recommend the following readings:
 * **GitHub Help:** [About pull requests](https://help.github.com/articles/about-pull-requests/).
 * **OSS Watch:** [What is a pull request?](http://oss-watch.ac.uk/resources/pullrequest)
 
