@@ -1,83 +1,80 @@
-# **O que é WekaPAR?**
-A WekaPAR é uma extensão que acrescenta recursos de visualização, filtragem e análise de Regras de Associação geradas a partir da ferramenta de mineração de dados [WEKA](http://www.cs.waikato.ac.nz/ml/weka/).
+# **What is WekaPAR?**
+The WekaPAR is an extension that adds features for viewing, filtering, and [Association Rules](http://www.saedsayad.com/association_rules.htm) analysis generated from the [WEKA](http://www.cs.waikato.ac.nz/ml/weka/) data mining tool.
 
-Esta extensão aprimora as funcionalidades da WEKA, acrescentando recursos de visualização e análise de regras geradas, de forma integrada a ferramenta WEKA, e sem a obrigatoriedade de realizar um processo de exportação e importação dos dados. Esta extensão não modifica a forma como as regras de associação são geradas na WEKA. 
+This extension enhances the functionality of the WEKA, adding and viewing capabilities generated rules analysis, in an integrated manner the WEKA tool, and without the obligation to carry out a process of export and import of data. This extension doesn't modify the way the Association Rules are generated in WEKA.
 
-O propósito da WekaPAR é prover ao usuário da ferramenta WEKA um ambiente onde as regras mais interessantes possam ser selecionadas, dado um conjunto de parâmetros estabelecidos pelo usuário, e, ao mesmo tempo que a WekaPAR se integra a WEKA, garante a independência entre a extração de regras de associação pelo algoritmo da WEKA e o pós-processamento dos padrões obtidos.
+The purpose of WekaPAR is to provide the user of the tool WEKA an environment where the most interesting rules can be selected, given a set of parameters set by the user, and, at the same time that the WekaPAR integrates WEKA, ensures the independence between the Association Rules extraction algorithm of the WEKA and the post-processing of the patterns obtained.
 
-> **Nota:** Para utilizar a extensão WekaPAR, é necessário que o usuário tenha instalado a ferramenta WEKA.
-Caso ainda não possua a ferramenta WEKA, clique [aqui](http://www.cs.waikato.ac.nz/ml/weka/downloading.html) para realizar o download.
+> **Note:** To use the extension WekaPAR, it's necessary that the user has installed the tool WEKA. If you don't have the tool WEKA, click [here](http://www.cs.waikato.ac.nz/ml/weka/downloading.html) to download.
 
-# **Como obter?**
-Para obter a extensão WekaPAR, clique [aqui](https://github.com/).
+# **How to get?**
+To download the WekaPAR extension, click [here](https://github.com/).
 
-> **Nota:** Não é necessário descompactar a extensão WekaPAR para efetuar o procedimento de instalação.
+> **Note:** It's not necessary to unpack the extension WekaPAR to perform the installation procedure.
 
-# **Como instalar?**
-Para instalar a extensão WekaPAR na ferramenta WEKA, você pode [assistir](https://www.youtube.com/watch?v=j2DjdK7gJJ8) ou ler as instruções abaixo.
+# **How to install?**
+To install the WekaPAR extension in the WEKA tool, you can [watch](https://www.youtube.com/watch?v=j2DjdK7gJJ8) or read the instructions below.
 
-> **Nota:** Em caso de dúvidas ou problemas, recomendamos o acesso à página do [gerenciador de pacotes](http://weka.wikispaces.com/How+do+I+use+the+package+manager%3F) disponibilizada pela WEKA.
+> **Note:** If you have questions or problems, we recommend the access to the page of the [package manager](http://weka.wikispaces.com/How+do+I+use+the+package+manager%3F) available from WEKA.
 
-## **Manual de Instalação:**
-> * Abra a ferramenta WEKA, clique em 'Tools' e depois em 'Package manager'.
-> * Clique em 'File/URL' no canto superior direito.
-> * Clique em 'Browse', localize e selecione a extensão WekaPAR. Em seguida, clique em 'OK'.
-> * Você deverá visualizar um aviso alertando a necessidade de reiniciar a ferramenta WEKA:
+## **Installation Manual:**
+> * Open the WEKA tool, click 'Tools' and then 'Package manager'.
+> * Click 'File/URL' in the upper right corner.
+> * Click 'Browse', locate and select the WekaPAR file extension. Then click 'OK'.
+> * You should see a warning alerting the need to restart the WEKA tool:
 > ![restart](https://lh3.googleusercontent.com/pHsG2cIzeKEczlh5bMVBOPABjcdx62gTDn1CBVXrVfaIKkWsss-703gvSGCsl-ys7DnwngL7ze1rkkApfbFC3bskXF60MNZbj462KInCs3DM2pGI36joRPEQw9hb6QM2RtAHtoO55Vc4CaKZ3saXQ_Aa8nSrNpu9rfIFVIePsZFXEqTR-IoQWEI_5jt3KR9n-HvBSPydfcuf49aXw2I5nhLfdZCIADuXRwwRKl0ot_O3AralfDD5egp4oUneDzxvp0B02b-Sb-o0LvX30USiySf47VD0-VLWR3_mYM63PHZUddAEgVQz4ls9w6NYI6-7nzZQd-JELm4-H7GpSsBcdyluSF3XB_O8qr_XwCAC8xE_vwnO82iGhShLIVJaKDM-BoPdBZrsY5wJBa9s98ykjdTfk8xfyN4Yzm7xD_Zvu35zCMcFs2pvXOJhhHQ83bNK-w0t6EGMV7Sp3wxGVGMLnu9AuswCXE5CU7jlYQLzslWwcKC4jK_JgyiS-2gRguTSClvruFIpezrja0DU4lT04xYiFgIGtHer0Ns6SCLldQZOrAgtDlPNELR3955IS77pmMX8If4GjZcdWWGv3OIxA7zM_4JkNiH05WPBFEGsJF-bWl0=w363-h157-no)
-> * Após reiniciar a ferramenta WEKA, clique em 'Explorer'.
-> * Você deverá visualizar uma nova aba chamada 'Postprocess associations'.
-> * Parabéns! Você instalou a extensão WekaPAR com sucesso.
+> * After restarting the WEKA tool, click 'Explorer'.
+> * You should see a new tab called 'Postprocess associations'.
+> * Congratulations! You have installed the extension WekaPAR with success.
 
-# **Como utilizar?**
-Para utilizar a extensão WekaPAR, você pode [assistir](https://www.youtube.com/watch?v=c-fJzvWmQ7A) ou ler as instruções abaixo.
+# **How to use?**
+To use the extension WekaPAR, you can [watch](https://www.youtube.com/watch?v=c-fJzvWmQ7A) or read the instructions below.
 
-## **Manual de Utilização:**
+## **User's Guide:**
 > ![plugin](https://lh3.googleusercontent.com/GRd4AlL2gZwFB31i18Brwt74V-rwe_XbQfVen8A_owL-8GHqV6FPNYQzNC1W92GUWYc447LqaanqHrVTHTdLWbBLfW_RWOS47ru7Ajz5t8JOKdcR8JBtNnMG8_UiR5S7GOYTDcs3Yjk4JU8EkdAWh4kDSpNNzAKtAeUXhQ0T0o3rAxGgcywftoYBQvlmuqo5FBlaiU2LVEfmtyi0dYO4SMlkkcsyZL4tIdEgajjVn0FB1ynROGhgJB71xO9h_9JTyhbuzj-s1oyzVJu7O9YoEqIuEu9pB0yUsySI4tZ4FsrHVD16X7vVZUsP-M3m9Nen-aSbI2wlljU8rMCvItv9r5K8_tNRnqIpWX5W6sx7F1voW9eewD2Oy_8CX8wB7zb0uc7FZF9xhhaqIh7MnkVsWu_WkBS205vESERBeDG7_LrptPGxPY6njG9q9OeISgMuKxU885wcR9bJMOIt5RywTC9wMjpGBldAJ1Tyffjo0GdQil7VN4CeEYy3-OIPeM8fOt320qGEa8BHofM4H0JVvysFSRpLz15AHfsWKtVvbmRs2N57zut92EY89Aw-1zgF7imVZYSxr3oDQZVjlB5DIXPRNDFtexvJY0O-_gQ8UkWGNK0=w1013-h451-no)
-> * Obtenha regras de associação normalmente, através da aba 'Associate'. Para obter instruções mais detalhadas sobre procedimentos anteriores a este, recomendamos assistir nosso [vídeo](https://www.youtube.com/watch?v=c-fJzvWmQ7A) contendo instruções detalhadas.
-> * Marque a opção 'Store output for visualization' e clique em 'Start' para obter as regras de associação.
-> * Em 'Result list', abra o menu de contexto, clicando com o botão direito do mouse, sobre o item desejado.
-> * Selecone 'Plugins' e depois 'View in postprocess tab'.
+> * Get association rules usually through the 'Associate' tab. For more detailed instructions on procedures prior to this, we recommend watch our [video](https://www.youtube.com/watch?v=c-fJzvWmQ7A) containing detailed instructions.
+> * Select the option 'Store output for visualization' and click 'Start' to get the Association Rules.
+> * In 'Result list', open the context menu, click on the right mouse button on the desired item.
+> * Select 'Plugins' and then 'View in post process tab'.
 
-> ### Na aba **'Postprocess associations'** você irá encontrar:
-![aba](https://lh3.googleusercontent.com/fjK8WwGw3_vONH2IjjsVaQvsWhZ1StoqC3Mtk7quBX3os1ykFQ2ItQ77SyMcI5i-l35uibfmumCkngXtzylif_OTGeivgMFOtd6QfWCyHy3kLKHfxab3KewAVZ-tyz4Ephgyk2QOVf_hv9N-oAe0YnqbhsYz3m4Vv3XbV-B0sCSldXRRMfH-0akDdSeOEmMXvXX-qjoxbpj9u5etOnjtTOYffAYXCGHQbycWh6JTyHObeE0k-KY2Pp5NymUKKfIK2MsA0Faj_WhtGFB-2vO7NQ2_6JAFK5ksQ2Xlhj-EVUwZNxJ-gMFlW0eqREvunfRd9778eipJCD23_C9A_J8_SLBeHwvYO2vjiWxOZ-OGXnbqNbhjEJ-W3ig7Z6qJvMfI7aUp6BMLo0Ndmxc6C_cKTn9Cay7AOZQI9Vqsi-cdkJrTrgY_CGqP9ykhQW2xEkPXta-bRriH3cZBY2q6YRyck54qhpy4fhHeJrnCf1JW9IDZ9xHUV5zX8rPWuEVskaQCmvdYNKHSeGzRO70PM84TGnY5XvjmbEwba9CMZ8bBp0l-eyHw6oT5Yul4bBbeU9ixica5kHbnWHbSLvbsfbmR7HPJ4M_jsB_oSgNwdLiCUtGY_hc=w1117-h466-no)
-> * **1) Command bar:** Contém opções para salvar as regras apresentadas em arquivo, abrir novamente o conjunto de regras e exportá-lo no formato CSV. No entanto, esta funcionalidade limita-se a etapa de pós-processamento. Caso exista a necessidade de refazer atividades relacionadas a outras etapas, como a seleção de dados, o algoritmo deverá ser executado novamente para gerar novas regras.
-> * **2) Filter for rules:** Contém opções de filtros para serem aplicados nas regras por meio da seleção de atributos e rótulos.
-> * **3) Minimun values for metrics:** Contém filtros para selecionar regras, com base em valores mínimos estabelecidos, para as medidas de interesse.
-> * **4) Rules:** Tabela para exibição das regras obtidas. Cada regra é exibida em uma linha contendo, além de seu antecedente e consequente, as medidas de interesse.
-> * **5) Status:** Permite que o usuário seja informado sobre o que está sendo executado pela extensão.
+> ### In 'Postprocess associations' tab you'll find:
+![tab](https://lh3.googleusercontent.com/fjK8WwGw3_vONH2IjjsVaQvsWhZ1StoqC3Mtk7quBX3os1ykFQ2ItQ77SyMcI5i-l35uibfmumCkngXtzylif_OTGeivgMFOtd6QfWCyHy3kLKHfxab3KewAVZ-tyz4Ephgyk2QOVf_hv9N-oAe0YnqbhsYz3m4Vv3XbV-B0sCSldXRRMfH-0akDdSeOEmMXvXX-qjoxbpj9u5etOnjtTOYffAYXCGHQbycWh6JTyHObeE0k-KY2Pp5NymUKKfIK2MsA0Faj_WhtGFB-2vO7NQ2_6JAFK5ksQ2Xlhj-EVUwZNxJ-gMFlW0eqREvunfRd9778eipJCD23_C9A_J8_SLBeHwvYO2vjiWxOZ-OGXnbqNbhjEJ-W3ig7Z6qJvMfI7aUp6BMLo0Ndmxc6C_cKTn9Cay7AOZQI9Vqsi-cdkJrTrgY_CGqP9ykhQW2xEkPXta-bRriH3cZBY2q6YRyck54qhpy4fhHeJrnCf1JW9IDZ9xHUV5zX8rPWuEVskaQCmvdYNKHSeGzRO70PM84TGnY5XvjmbEwba9CMZ8bBp0l-eyHw6oT5Yul4bBbeU9ixica5kHbnWHbSLvbsfbmR7HPJ4M_jsB_oSgNwdLiCUtGY_hc=w1117-h466-no)
+> * **1) Command bar:** It contains options to save the rules presented on file, reopen the set of rules and export it in CSV format. However, this feature is limited to postprocessing step. If there's a need to redo activities related to other steps, such as selecting data, the algorithm should be run again to generate new rules.
+> * **2) Filter for rules:** It contains filter options to be applied in the rules by selecting attributes and labels.
+> * **3) Minimun values for metrics:** It contains filters to set rules based on established minimum values for the measures of interest.
+> * **4) Rules:** Table to display the obtained rules. Each rule is displayed in a line containing, in addition to its antecedent and consequent, the measures of interest.
+> * **5) Status:** It allows the user to be informed about what is running in the extension.
 
-# **Qual a compatibilidade?**
-A extensão WekaPAR funciona a partir da versão 3.7.8 da ferramenta WEKA. Entretanto, aconselhamos que os usuários estejam com a ferramenta WEKA em sua versão 3.8.0 ou superior.
+# **What is compatibility?**
+The WekaPAR extension works from version 3.7.8 WEKA tool. However, we recommend that users are with the WEKA tool in your version 3.8.0 or higher.
 
-Até a versão 3.7.13 existia um bug que, em alguns casos, poderia gerar valores ligeiramente diferentes para as medidas de interesse, quando comparados com a saída original. Este problema foi [reportado](http://weka.8497.n7.nabble.com/Getting-different-metric-s-values-when-implementing-AssociationRuleVisualizePlugin-td35547.html) na lista de usuários da WEKA e foi corrigido, mas essa correção foi [disponibilizada](https://svn.cms.waikato.ac.nz/svn/weka/branches/stable-3-8/wekadocs/changelogs/CHANGELOG-3-8-0) apenas na versão 3.8.0. 
+Up to version 3.7.13 there was a bug that in some cases could generate slightly different values for the measures of interest, when compared with the original output. This problem was [reported](http://weka.8497.n7.nabble.com/Getting-different-metric-s-values-when-implementing-AssociationRuleVisualizePlugin-td35547.html) in WEKA users list and has been fixed, but this fix has been made available only in version [3.8.0](https://svn.cms.waikato.ac.nz/svn/weka/branches/stable-3-8/wekadocs/changelogs/CHANGELOG-3-8-0).
 
-Portanto, esta é a versão na qual o plugin pode ser utilizado sem o bug.
+So, this is the version in which the plugin can be used without the bug.
 
-# **Como contribuir com a WekaPAR?**
-Você pode contribuir com a extensão WekaPAR das seguintes formas:
-* Através de um processo de pull request.
+# **How to contribute with the WekaPAR?**
+You can contribute to the WekaPAR extension in the following ways:
+* Through a **pull request** process.
 
-> ## **Sobre o processo de pull request:**
-> Um pull request é uma forma de submeter contribuições para um projeto de código aberto. O processo de pull request ocorre quando um desenvolvedor envia mudanças com o intuito de serem incluídas no repositório principal, que podem ou não ser aceitas.
+> ## **About the pull request process:**
+> A pull request is a way to submit contributions to an open source project. The pull request process occurs when a developer sends changes in order to be included in the main repository, which may or may not be accepted.
 
-> Para mais detalhes sobre o processo de pull request, recomendamos as seguintes leituras:
+> For more details on the pull request process, we recommend the following readings:
 * **GitHub Help:** [About pull requests](https://help.github.com/articles/about-pull-requests/).
 * **OSS Watch:** [What is a pull request?](http://oss-watch.ac.uk/resources/pullrequest)
 
-> **Nota:** Recomendamos a consulta ao [manual](https://sourceforge.net/projects/weka/files/documentation/3.8.x/WekaManual-3-8-0.pdf/download?use_mirror=ufpr&download=) e ao [Wiki](http://weka.wikispaces.com/) da ferramenta WEKA para informações sobre o desenvolvimento de extensões.
+> **Note:** We recommend consulting the [manual](https://sourceforge.net/projects/weka/files/documentation/3.8.x/WekaManual-3-8-0.pdf/download?use_mirror=ufpr&download=) and the [Wiki](http://weka.wikispaces.com/) of WEKA tool for information about the development of extensions.
 
-* Reportando um problema ou bug na extensão WekaPAR.
+* Reporting a **problem or bug** in the WekaPAR extension.
 
-> ## **Problemas ou bugs:**
-> Você pode contribuir com a extensão WekaPAR [reportando](https://github.com/) problemas ou bugs encontrados durante a utilização.
+> ## **Problems or bugs:**
+> You can contribute with the extension WekaPAR reporting problems or bugs found during use.
 
-# **Estou com problemas ou dúvidas. O que devo fazer?**
-* Para problemas com o valores divergentes, leia a seção 'Compatibilidade' ou clique [aqui](https://github.com/).
+# **I have problems or questions. What should I do?**
+* For problems with the diverging values, read the [compatibility section](https://github.com/).
 
-* Para problemas ou dúvidas **que não possuam** relação direta com a extensão WekaPAR, recomendamos a [lista de usuários](https://list.waikato.ac.nz/mailman/listinfo/wekalist) da ferramenta WEKA.
+* For problems or questions which **do not have** a direct relation with the WekaPAR extension, we recommend the [list of users](https://list.waikato.ac.nz/mailman/listinfo/wekalist) of the WEKA tool.
 
-* Para dúvidas e sugestões **que possuam** relação direta com a extensão WekaPAR, você pode entrar em contato conosco através do e-mail: **danielnsilva@gmail.com**.
-
-
+* For questions and suggestions **that have** direct relation with the extension WekaPAR, you may contact us by e-mail: **danielnsilva@gmail.com**.
 
 
