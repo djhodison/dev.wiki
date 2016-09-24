@@ -32,7 +32,7 @@ To use the extension WekaPAR, you can [watch](https://www.youtube.com/watch?v=c-
 
 ## **User's Guide:**
 > ![plugin](https://lh3.googleusercontent.com/GRd4AlL2gZwFB31i18Brwt74V-rwe_XbQfVen8A_owL-8GHqV6FPNYQzNC1W92GUWYc447LqaanqHrVTHTdLWbBLfW_RWOS47ru7Ajz5t8JOKdcR8JBtNnMG8_UiR5S7GOYTDcs3Yjk4JU8EkdAWh4kDSpNNzAKtAeUXhQ0T0o3rAxGgcywftoYBQvlmuqo5FBlaiU2LVEfmtyi0dYO4SMlkkcsyZL4tIdEgajjVn0FB1ynROGhgJB71xO9h_9JTyhbuzj-s1oyzVJu7O9YoEqIuEu9pB0yUsySI4tZ4FsrHVD16X7vVZUsP-M3m9Nen-aSbI2wlljU8rMCvItv9r5K8_tNRnqIpWX5W6sx7F1voW9eewD2Oy_8CX8wB7zb0uc7FZF9xhhaqIh7MnkVsWu_WkBS205vESERBeDG7_LrptPGxPY6njG9q9OeISgMuKxU885wcR9bJMOIt5RywTC9wMjpGBldAJ1Tyffjo0GdQil7VN4CeEYy3-OIPeM8fOt320qGEa8BHofM4H0JVvysFSRpLz15AHfsWKtVvbmRs2N57zut92EY89Aw-1zgF7imVZYSxr3oDQZVjlB5DIXPRNDFtexvJY0O-_gQ8UkWGNK0=w1013-h451-no)
-> * Get association rules usually through the 'Associate' tab. For more detailed instructions on procedures prior to this, we recommend watch our [video](https://www.youtube.com/watch?v=c-fJzvWmQ7A) containing detailed instructions.
+> * Get association rules usually through the 'Associate' tab. For more detailed instructions about procedures prior to this, we recommend watch our [video](https://www.youtube.com/watch?v=c-fJzvWmQ7A) containing detailed instructions.
 > * Select the option 'Store output for visualization' and click 'Start' to get the Association Rules.
 > * In 'Result list', open the context menu, click on the right mouse button on the desired item.
 > * Select 'Plugins' and then 'View in post process tab'.
@@ -45,7 +45,7 @@ To use the extension WekaPAR, you can [watch](https://www.youtube.com/watch?v=c-
 > * **4) Rules:** Table to display the obtained rules. Each rule is displayed in a line containing, in addition to its antecedent and consequent, the measures of interest.
 > * **5) Status:** It allows the user to be informed about what is running in the extension.
 
-# **What is compatibility?**
+# **Wich's the compatibility?**
 The WekaPAR extension works from version 3.7.8 WEKA tool. However, we recommend that users are with the WEKA tool in your version 3.8.0 or higher.
 
 Up to version 3.7.13 there was a bug that in some cases could generate slightly different values for the measures of interest, when compared with the original output. This problem was [reported](http://weka.8497.n7.nabble.com/Getting-different-metric-s-values-when-implementing-AssociationRuleVisualizePlugin-td35547.html) in WEKA users list and has been fixed, but this fix has been made available only in version [3.8.0](https://svn.cms.waikato.ac.nz/svn/weka/branches/stable-3-8/wekadocs/changelogs/CHANGELOG-3-8-0).
