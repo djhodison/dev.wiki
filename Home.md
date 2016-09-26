@@ -15,7 +15,7 @@ To download the WekaPAR extension, click [here](https://github.com/).
 # **How to install?**
 To install the WekaPAR extension in the WEKA tool, you can [watch](https://www.youtube.com/watch?v=j2DjdK7gJJ8) or read the instructions below.
 
-> **Note:** If you have questions or issues, we recommend you to access the [package manager](http://weka.wikispaces.com/How+do+I+use+the+package+manager%3F) page available for WEKA
+> **Note:** If you have questions or issues, we recommend you to access the [package manager](http://weka.wikispaces.com/How+do+I+use+the+package+manager%3F) page available for WEKA.
 
 ## **Installation Manual:**
 > * Open the WEKA tool, click 'Tools' and then 'Package manager'.
@@ -68,7 +68,7 @@ You can contribute to the WekaPAR extension in the following ways:
 * Reporting an **issue or bug** in the WekaPAR extension.
 
 > ## **Issues or bugs:**
-> You can contribute with the WekaPAR extension reporting issues or bugs found during use.
+> You can contribute to the WekaPAR extension reporting issues or bugs found during use.
 
 # **I have issues or questions. What should I do?**
 * For issues with the diverging values, read the [compatibility section](https://github.com/).
