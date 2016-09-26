@@ -3,19 +3,19 @@ The WekaPAR is an extension that adds features for viewing, filtering, and [Asso
 
 This extension enhances the functionality of the WEKA, adding and viewing capabilities generated rules analysis, in an integrated manner the WEKA tool, and without the obligation to carry out a process of export and import of data. This extension doesn't modify the way the Association Rules are generated in WEKA.
 
-The purpose of WekaPAR is to provide the user of the tool WEKA an environment where the most interesting rules can be selected, given a set of parameters set by the user, and, at the same time that the WekaPAR integrates WEKA, ensures the independence between the Association Rules extraction algorithm of the WEKA and the post-processing of the patterns obtained.
+The purpose of WekaPAR is to provide the user of the WEKA tool an environment where the most interesting rules can be selected, given a set of parameters set by the user, and, at the same time that the WekaPAR integrates WEKA, ensures the independence between the Association Rules extraction algorithm of the WEKA and the post-processing of the patterns obtained.
 
-> **Note:** To use the extension WekaPAR, it's necessary that the user has installed the tool WEKA. If you don't have the tool WEKA, click [here](http://www.cs.waikato.ac.nz/ml/weka/downloading.html) to download.
+> **Note:** To use the WekaPAR extension, it's necessary that the user has installed the WEKA tool. If you don't have the WEKA tool, click [here](http://www.cs.waikato.ac.nz/ml/weka/downloading.html) to download.
 
-# **How to get?**
+# **How can I get?**
 To download the WekaPAR extension, click [here](https://github.com/).
 
-> **Note:** It's not necessary to unpack the extension WekaPAR to perform the installation procedure.
+> **Note:** It's not necessary to unpack the WekaPAR extension to perform the installation procedure.
 
 # **How to install?**
 To install the WekaPAR extension in the WEKA tool, you can [watch](https://www.youtube.com/watch?v=j2DjdK7gJJ8) or read the instructions below.
 
-> **Note:** If you have questions or problems, we recommend the access to the page of the [package manager](http://weka.wikispaces.com/How+do+I+use+the+package+manager%3F) available from WEKA.
+> **Note:** If you have questions or issues, we recommend you to access the [package manager](http://weka.wikispaces.com/How+do+I+use+the+package+manager%3F) page available for WEKA
 
 ## **Installation Manual:**
 > * Open the WEKA tool, click 'Tools' and then 'Package manager'.
@@ -25,10 +25,10 @@ To install the WekaPAR extension in the WEKA tool, you can [watch](https://www.y
 > ![restart](https://lh3.googleusercontent.com/pHsG2cIzeKEczlh5bMVBOPABjcdx62gTDn1CBVXrVfaIKkWsss-703gvSGCsl-ys7DnwngL7ze1rkkApfbFC3bskXF60MNZbj462KInCs3DM2pGI36joRPEQw9hb6QM2RtAHtoO55Vc4CaKZ3saXQ_Aa8nSrNpu9rfIFVIePsZFXEqTR-IoQWEI_5jt3KR9n-HvBSPydfcuf49aXw2I5nhLfdZCIADuXRwwRKl0ot_O3AralfDD5egp4oUneDzxvp0B02b-Sb-o0LvX30USiySf47VD0-VLWR3_mYM63PHZUddAEgVQz4ls9w6NYI6-7nzZQd-JELm4-H7GpSsBcdyluSF3XB_O8qr_XwCAC8xE_vwnO82iGhShLIVJaKDM-BoPdBZrsY5wJBa9s98ykjdTfk8xfyN4Yzm7xD_Zvu35zCMcFs2pvXOJhhHQ83bNK-w0t6EGMV7Sp3wxGVGMLnu9AuswCXE5CU7jlYQLzslWwcKC4jK_JgyiS-2gRguTSClvruFIpezrja0DU4lT04xYiFgIGtHer0Ns6SCLldQZOrAgtDlPNELR3955IS77pmMX8If4GjZcdWWGv3OIxA7zM_4JkNiH05WPBFEGsJF-bWl0=w363-h157-no)
 > * After restarting the WEKA tool, click 'Explorer'.
 > * You should see a new tab called 'Postprocess associations'.
-> * Congratulations! You have installed the extension WekaPAR with success.
+> * Congratulations! You have successfully installed the WekaPAR extension.
 
 # **How to use?**
-To use the extension WekaPAR, you can [watch](https://www.youtube.com/watch?v=c-fJzvWmQ7A) or read the instructions below.
+To use the WekaPAR extension, you can [watch](https://www.youtube.com/watch?v=c-fJzvWmQ7A) or read the instructions below.
 
 ## **User's Guide:**
 > ![plugin](https://lh3.googleusercontent.com/GRd4AlL2gZwFB31i18Brwt74V-rwe_XbQfVen8A_owL-8GHqV6FPNYQzNC1W92GUWYc447LqaanqHrVTHTdLWbBLfW_RWOS47ru7Ajz5t8JOKdcR8JBtNnMG8_UiR5S7GOYTDcs3Yjk4JU8EkdAWh4kDSpNNzAKtAeUXhQ0T0o3rAxGgcywftoYBQvlmuqo5FBlaiU2LVEfmtyi0dYO4SMlkkcsyZL4tIdEgajjVn0FB1ynROGhgJB71xO9h_9JTyhbuzj-s1oyzVJu7O9YoEqIuEu9pB0yUsySI4tZ4FsrHVD16X7vVZUsP-M3m9Nen-aSbI2wlljU8rMCvItv9r5K8_tNRnqIpWX5W6sx7F1voW9eewD2Oy_8CX8wB7zb0uc7FZF9xhhaqIh7MnkVsWu_WkBS205vESERBeDG7_LrptPGxPY6njG9q9OeISgMuKxU885wcR9bJMOIt5RywTC9wMjpGBldAJ1Tyffjo0GdQil7VN4CeEYy3-OIPeM8fOt320qGEa8BHofM4H0JVvysFSRpLz15AHfsWKtVvbmRs2N57zut92EY89Aw-1zgF7imVZYSxr3oDQZVjlB5DIXPRNDFtexvJY0O-_gQ8UkWGNK0=w1013-h451-no)
@@ -45,7 +45,7 @@ To use the extension WekaPAR, you can [watch](https://www.youtube.com/watch?v=c-
 > * **4) Rules:** Table to display the obtained rules. Each rule is displayed in a line containing, in addition to its antecedent and consequent, the measures of interest.
 > * **5) Status:** It allows the user to be informed about what is running in the extension.
 
-# **What is the compatibility?**
+# **What is compatible?**
 The WekaPAR extension works from WEKA version 3.7.8 on. However, we recommend users to own WEKA version 3.8.0 or higher.
 
 Up to version 3.7.13 there was a bug that in some cases could generate slightly different values for the measures of interest, when compared with the original output. This problem was [reported](http://weka.8497.n7.nabble.com/Getting-different-metric-s-values-when-implementing-AssociationRuleVisualizePlugin-td35547.html) in WEKA users list and has been fixed, but this fix has been made available only in version [3.8.0](https://svn.cms.waikato.ac.nz/svn/weka/branches/stable-3-8/wekadocs/changelogs/CHANGELOG-3-8-0).
