@@ -1,9 +1,9 @@
 # **What is WekaPAR?**
-The WekaPAR is an extension that adds features for viewing, filtering, and [Association Rules](http://www.saedsayad.com/association_rules.htm) analysis generated from the [WEKA](http://www.cs.waikato.ac.nz/ml/weka/) data mining tool.
+The WekaPAR is an extension that adds features for viewing, filtering, and [Association Rules](http://www.saedsayad.com/association_rules.htm) analysis generated from [WEKA](http://www.cs.waikato.ac.nz/ml/weka/) data mining tool.
 
-This extension enhances the functionality of WEKA, adding and viewing capabilities generated rules analysis, in an integrated manner the WEKA tool, and without the obligation to carry out a process of export and import of data. This extension doesn't modify the way the Association Rules are generated in WEKA.
+This extension enhances the functionality of WEKA, adding and viewing capabilities generated rules analysis, in an integrated manner, and without the obligation to carry out a process of export and import of data. This extension doesn't modify the way the Association Rules are generated in WEKA.
 
-The purpose of WekaPAR is to provide the WEKA tool user an environment where the most interesting rules can be selected, given a set of parameters set by the user, and, at the same time that WekaPAR integrates WEKA, ensures the independence between the Association Rules extraction algorithm of WEKA and the post-processing of the patterns obtained.
+The purpose of WekaPAR is to provide WEKA tool user an environment where the most interesting rules can be selected, given a set of parameters set by the user, and, at the same time that WekaPAR integrates WEKA, ensures the independence between the Association Rules extraction algorithm of WEKA and the post-processing of the patterns obtained.
 
 > **Note:** To use the WekaPAR extension, it's necessary that the user has installed the WEKA tool. If you don't have the WEKA tool, click [here](http://www.cs.waikato.ac.nz/ml/weka/downloading.html) to download.
 
