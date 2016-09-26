@@ -71,7 +71,7 @@ You can contribute to the WekaPAR extension in the following ways:
 > You can contribute to the WekaPAR extension reporting issues or bugs found during use.
 
 # **I have issues or questions. What should I do?**
-* For issues with the diverging values, read [compatibility section](https://github.com/).
+* For issues with diverging values, read the [compatibility section](https://github.com/).
 
 * For issues or questions **unrelated** to the WekaPAR extension, we recommend the [list of users](https://list.waikato.ac.nz/mailman/listinfo/wekalist) of the WEKA tool.
 
