@@ -46,7 +46,7 @@ To use the extension WekaPAR, you can [watch](https://www.youtube.com/watch?v=c-
 > * **5) Status:** It allows the user to be informed about what is running in the extension.
 
 # **What is the compatibility?**
-The WekaPAR extension works from version 3.7.8 WEKA tool. However, we recommend that users are with the WEKA tool in your version 3.8.0 or higher.
+The WekaPAR extension works from WEKA version 3.7.8 on. However, we recommend users to own WEKA version 3.8.0 or higher.
 
 Up to version 3.7.13 there was a bug that in some cases could generate slightly different values for the measures of interest, when compared with the original output. This problem was [reported](http://weka.8497.n7.nabble.com/Getting-different-metric-s-values-when-implementing-AssociationRuleVisualizePlugin-td35547.html) in WEKA users list and has been fixed, but this fix has been made available only in version [3.8.0](https://svn.cms.waikato.ac.nz/svn/weka/branches/stable-3-8/wekadocs/changelogs/CHANGELOG-3-8-0).
 
@@ -65,16 +65,16 @@ You can contribute to the WekaPAR extension in the following ways:
 
 > **Note:** We recommend consulting the [manual](https://sourceforge.net/projects/weka/files/documentation/3.8.x/WekaManual-3-8-0.pdf/download?use_mirror=ufpr&download=) and the [Wiki](http://weka.wikispaces.com/) of WEKA tool for information about the development of extensions.
 
-* Reporting a **problem or bug** in the WekaPAR extension.
+* Reporting an **issue or bug** in the WekaPAR extension.
 
-> ## **Problems or bugs:**
-> You can contribute with the extension WekaPAR reporting problems or bugs found during use.
+> ## **Issues or bugs:**
+> You can contribute with the WekaPAR extension reporting issues or bugs found during use.
 
-# **I have problems or questions. What should I do?**
-* For problems with the diverging values, read the [compatibility section](https://github.com/).
+# **I have issues or questions. What should I do?**
+* For issues with the diverging values, read the [compatibility section](https://github.com/).
 
-* For problems or questions which **doesn't have** a direct relation with the WekaPAR extension, we recommend the [list of users](https://list.waikato.ac.nz/mailman/listinfo/wekalist) of the WEKA tool.
+* For issues or questions **unrelated** to the WekaPAR extension, we recommend the [list of users](https://list.waikato.ac.nz/mailman/listinfo/wekalist) of the WEKA tool.
 
-* For questions and suggestions **that have** direct relation with the extension WekaPAR, you may contact us by e-mail: **danielnsilva@gmail.com**.
+* For questions and suggestions **that have** direct relation with the WekaPAR extension, you may contact us by e-mail: **danielnsilva@gmail.com**.
 
 
