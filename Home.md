@@ -45,7 +45,7 @@ To use the extension WekaPAR, you can [watch](https://www.youtube.com/watch?v=c-
 > * **4) Rules:** Table to display the obtained rules. Each rule is displayed in a line containing, in addition to its antecedent and consequent, the measures of interest.
 > * **5) Status:** It allows the user to be informed about what is running in the extension.
 
-# **Wich's the compatibility?**
+# **What is the compatibility?**
 The WekaPAR extension works from version 3.7.8 WEKA tool. However, we recommend that users are with the WEKA tool in your version 3.8.0 or higher.
 
 Up to version 3.7.13 there was a bug that in some cases could generate slightly different values for the measures of interest, when compared with the original output. This problem was [reported](http://weka.8497.n7.nabble.com/Getting-different-metric-s-values-when-implementing-AssociationRuleVisualizePlugin-td35547.html) in WEKA users list and has been fixed, but this fix has been made available only in version [3.8.0](https://svn.cms.waikato.ac.nz/svn/weka/branches/stable-3-8/wekadocs/changelogs/CHANGELOG-3-8-0).
