@@ -7,7 +7,7 @@ The purpose of WekaPAR is to provide the user of the WEKA tool an environment wh
 
 > **Note:** To use the WekaPAR extension, it's necessary that the user has installed the WEKA tool. If you don't have the WEKA tool, click [here](http://www.cs.waikato.ac.nz/ml/weka/downloading.html) to download.
 
-# **How can I get?**
+# **How to get?**
 To download the WekaPAR extension, click [here](https://github.com/).
 
 > **Note:** It's not necessary to unpack the WekaPAR extension to perform the installation procedure.
