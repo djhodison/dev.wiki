@@ -1,5 +1,5 @@
 # **What is WekaPAR?**
-The WekaPAR is an extension that adds features for viewing, filtering, and [Association Rules](http://www.saedsayad.com/association_rules.htm) analysis generated from [WEKA](http://www.cs.waikato.ac.nz/ml/weka/) data mining tool.
+WekaPAR is an extension that adds features for viewing, filtering, and [Association Rules](http://www.saedsayad.com/association_rules.htm) analysis generated from [WEKA](http://www.cs.waikato.ac.nz/ml/weka/) data mining tool.
 
 This extension enhances the functionality of WEKA, adding and viewing capabilities generated rules analysis, in an integrated manner, and without the obligation to carry out a process of export and import of data. This extension doesn't modify the way the Association Rules are generated in WEKA.
 
